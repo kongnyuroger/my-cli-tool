@@ -1,0 +1,17 @@
+{
+  "name": "my-app",
+  "version": "3..52",
+  "description": "ya yo is a ya yo want play with ya yo haa ",
+  "main": "index.js",
+  "testCommand": "jest",
+  "gitRepo": "ljlk",
+  "keywords": [
+    "hi",
+    " hello",
+    " good morning",
+    " good evening",
+    " gods of our land"
+  ],
+  "author": "user",
+  "license": "ICS"
+}
