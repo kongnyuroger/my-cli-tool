@@ -1,16 +1,16 @@
 {
-  "name": "my-app",
-  "version": "3..52",
-  "description": "ya yo is a ya yo want play with ya yo haa ",
+  "name": "cli-tool",
+  "version": "1.0.0",
+  "description": "my cli tool",
   "main": "index.js",
-  "testCommand": "jest",
-  "gitRepo": "ljlk",
+  "script": {
+    "test": "jest"
+  },
+  "gitRepo": "",
   "keywords": [
-    "hi",
-    " hello",
-    " good morning",
-    " good evening",
-    " gods of our land"
+    "Good",
+    " Better",
+    " Best"
   ],
   "author": "user",
   "license": "ICS"

@@ -17,6 +17,7 @@ const testCommand = await rl.question("test command: (jest)")
 const  gitRepo= await rl.question("git repository: ")
 
 const keywordsStr = await rl.question("keywords: ")
+
 const keywords = keywordsStr.split(',')
 //const author = await rl.question(`author: (${userInfor.username}`)
 const license = await rl.question("linces: (ICS)")
@@ -27,7 +28,9 @@ const packageData = {
   version: version || "1.0.0",
   description,
   main: entryPoint || "index.js",
-  testCommand: testCommand || "jest",
+  script:{
+    test: testCommand || "jest",
+  },
   gitRepo,
   keywords,
   author: userInfor.username,
@@ -46,7 +49,7 @@ else {
   rl.close();
 }
 
-console.log(`reated package.json at ${filePath}`);
+console.log(`Created package.json at ${filePath}`);
 
 
 rl.close();
